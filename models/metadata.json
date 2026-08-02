@@ -1,0 +1,54 @@
+{
+  "best_model_name": "Logistic Regression",
+  "results": {
+    "Logistic Regression": {
+      "roc_auc": 0.844837117982898,
+      "pr_auc": 0.6572403040864776,
+      "f1_at_0.5": 0.6242038216560509
+    },
+    "Random Forest": {
+      "roc_auc": 0.8434265932987159,
+      "pr_auc": 0.6578684036418596,
+      "f1_at_0.5": 0.6349206349206349
+    }
+  },
+  "cost_optimized_threshold": 0.36000000000000004,
+  "default_threshold": 0.5,
+  "assumptions": {
+    "avg_monthly_charge": 64.0888573456352,
+    "assumed_ltv_months": 12,
+    "cost_false_negative": 769.0662881476225,
+    "cost_false_positive": 192.26657203690561
+  },
+  "test_set_size": 1409,
+  "numeric_features": [
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "num_services",
+    "no_protection_addons",
+    "avg_monthly_spend",
+    "charge_increase_ratio",
+    "high_risk_combo",
+    "is_new_customer"
+  ],
+  "categorical_features": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "tenure_bucket"
+  ]
+}

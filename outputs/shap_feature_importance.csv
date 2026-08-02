@@ -1,0 +1,16 @@
+feature,mean_abs_shap
+tenure,0.3504531158892522
+Contract_Month-to-month,0.2652233801194893
+avg_monthly_spend,0.1911396085783443
+Contract_Two year,0.18647123717868352
+is_new_customer,0.1714668758624414
+MonthlyCharges,0.16421408134837537
+PaperlessBilling_Yes,0.15183395442496744
+InternetService_Fiber optic,0.13840740891084377
+TechSupport_No,0.10593840378184939
+InternetService_DSL,0.10509704550703608
+Dependents_Yes,0.10286175920610036
+OnlineSecurity_No,0.10113697405314827
+MultipleLines_No,0.10011629870036533
+TotalCharges,0.09401025571844303
+high_risk_combo,0.07686057636434218
